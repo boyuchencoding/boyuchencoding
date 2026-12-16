@@ -4,7 +4,7 @@ Data Science graduate student at **NYU Center for Data Science**. I work on **mu
 
 - 🔬 Interests: LLM reasoning, multilingual speech/NLP, interpretability & visualization for ML
 - 🛠️ Toolbox: Python · PyTorch · Hugging Face · vLLM · NVIDIA NeMo · pandas / scikit-learn · D3.js · FastAPI · MongoDB · Slurm/HPC
-- 📫 Reach me: <!-- add email / LinkedIn / personal site -->
+- 📫 Reach me: https://linkedin.com/in/boyu-chen-a90b5b2a6 · boyuchen2025@outlook.com
 
 ---
 
